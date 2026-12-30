@@ -45,3 +45,23 @@ TicketForge is a web-based event management and ticketing platform that brings m
 ---
 
 *TicketForge – Discover Events. Book Tickets. Experience More.*
+
+
+## Local Development Setup
+
+### Requirements
+- XAMPP with PHP 8
+- MySQL
+- Git
+- Composer
+
+### Setup
+1. Clone this repository.
+2. Place the project in the XAMPP htdocs folder.
+3. Start Apache and MySQL.
+4. Run composer install when composer.json is available.
+5. Import the project database schema when available.
+6. Configure the local database connection.
+7. Open the project in your browser.
+
+Do not commit database passwords or email credentials.
