@@ -1,0 +1,29 @@
+.tf-home-events {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+.tf-home-events h2 {
+    text-align: center;
+    margin: 0 0 25px;
+    color: #172554;
+}
+
+.tf-home-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+@media (max-width: 900px) {
+    .tf-home-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .tf-home-grid {
+        grid-template-columns: 1fr;
+    }
+}
